@@ -13,3 +13,5 @@ docs/
 *.html
 data.json
 python-out/*.json
+config.bat
+node_modules
