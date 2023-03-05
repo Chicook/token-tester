@@ -1,6 +1,10 @@
 """
 Hack script to upsert results into the json
 """
+import lib.clients
+import lib.http_session
+import lib.transport
+import lib.session
 import json
 import argparse
 import json
